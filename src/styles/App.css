@@ -1,0 +1,189 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #0b1220;
+  color: #e5e7eb;
+  transition: background .2s ease, color .2s ease;
+}
+
+body.theme-light {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+a {
+  color: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+}
+
+.app-shell.dark {
+  background: #0b1220;
+}
+
+.app-shell.light {
+  background: #f3f4f6;
+}
+
+.sidebar {
+  background: #111827;
+  border-right: 1px solid #1f2937;
+  padding: 24px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.app-shell.light .sidebar {
+  background: #ffffff;
+  border-right-color: #e5e7eb;
+}
+
+.brand {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #f9fafb;
+}
+
+.brand-sub {
+  margin-top: 4px;
+  color: #94a3b8;
+  font-size: .92rem;
+}
+
+.app-shell.light .brand,
+.app-shell.light .nav-item,
+.app-shell.light .brand-sub {
+  color: #111827;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nav-item {
+  text-decoration: none;
+  padding: 12px 14px;
+  border-radius: 12px;
+  color: #cbd5e1;
+  border: 1px solid transparent;
+  transition: .2s ease;
+  background: transparent;
+}
+
+.nav-item:hover {
+  background: #0f172a;
+  border-color: #243041;
+  color: #fff;
+}
+
+.nav-item.active {
+  background: #1f2937;
+  border-color: #334155;
+  color: #fff;
+}
+
+.app-shell.light .nav-item:hover {
+  background: #f3f4f6;
+  border-color: #d1d5db;
+  color: #111827;
+}
+
+.app-shell.light .nav-item.active {
+  background: #e5e7eb;
+  border-color: #d1d5db;
+  color: #111827;
+}
+
+.theme-toggle {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #334155;
+  background: #1f2937;
+  color: #fff;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.app-shell.light .theme-toggle {
+  background: #111827;
+}
+
+.main-panel {
+  padding: 28px;
+  overflow: auto;
+}
+
+.card {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 20px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.18);
+}
+
+.app-shell.light .card {
+  background: #fff;
+  border-color: #e5e7eb;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.06);
+}
+
+.section-title {
+  margin: 0 0 18px;
+  font-size: 2rem;
+}
+
+.page-subtitle {
+  margin: -4px 0 24px;
+  color: #94a3b8;
+}
+
+.app-shell.light .page-subtitle {
+  color: #6b7280;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: 0;
+    border-bottom: 1px solid #1f2937;
+  }
+
+  .app-shell.light .sidebar {
+    border-bottom-color: #e5e7eb;
+  }
+
+  .nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .nav-item {
+    flex: 1 1 120px;
+    text-align: center;
+  }
+
+  .main-panel {
+    padding: 16px;
+  }
+}

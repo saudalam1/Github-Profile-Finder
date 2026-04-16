@@ -1,0 +1,279 @@
+.github-finder {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.github-finder h1 {
+  margin: 0 0 8px;
+  font-size: 2.2rem;
+  color: #f8fafc;
+}
+
+.search-form {
+  margin: 22px 0 18px;
+}
+
+.search-input-group {
+  display: flex;
+  gap: 12px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: #e5e7eb;
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: #64748b;
+}
+
+.search-input:focus {
+  border-color: #64748b;
+  box-shadow: 0 0 0 3px rgba(100,116,139,0.15);
+}
+
+.search-button {
+  padding: 14px 22px;
+  border: 1px solid #334155;
+  background: #1f2937;
+  color: #fff;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.search-button:hover:not(:disabled) {
+  background: #273244;
+}
+
+.search-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.user-card,
+.chart-container,
+.repo-item,
+.loading,
+.error,
+.no-repos {
+  background: #0f172a;
+  border: 1px solid #243041;
+  border-radius: 18px;
+}
+
+.user-card {
+  padding: 22px;
+  display: flex;
+  gap: 22px;
+  align-items: flex-start;
+  margin-bottom: 18px;
+}
+
+.user-avatar {
+  width: 128px;
+  height: 128px;
+  border-radius: 18px;
+  object-fit: cover;
+  border: 1px solid #334155;
+}
+
+.user-info h2 {
+  margin: 0 0 6px;
+  color: #f8fafc;
+}
+
+.username,
+.bio,
+.user-details,
+.stat-item,
+.repo-description {
+  color: #94a3b8;
+}
+
+.bio {
+  margin: 10px 0 14px;
+}
+
+.user-stats {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  min-width: 110px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #111827;
+  border: 1px solid #243041;
+  text-align: center;
+}
+
+.stat strong {
+  display: block;
+  font-size: 1.3rem;
+  color: #f8fafc;
+  margin-bottom: 4px;
+}
+
+.chart-container {
+  padding: 18px;
+  margin: 18px 0;
+  height: 380px;
+}
+
+.repos-container h3 {
+  margin: 26px 0 12px;
+  color: #f8fafc;
+}
+
+.repos-list {
+  display: grid;
+  gap: 14px;
+}
+
+.repo-item {
+  padding: 18px;
+}
+
+.repo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.repo-name {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.repo-name:hover {
+  text-decoration: underline;
+}
+
+.repo-language {
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #1e293b;
+  color: #cbd5e1;
+  border: 1px solid #334155;
+  font-size: .85rem;
+}
+
+.repo-stats {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.loading,
+.error,
+.no-repos {
+  padding: 18px;
+  color: #cbd5e1;
+}
+
+.error {
+  color: #fecaca;
+  border-color: #7f1d1d;
+  background: #2a1111;
+}
+
+.results-list {
+  margin-top: 20px;
+}
+
+.results-list h3 {
+  margin: 0 0 12px;
+  color: #f8fafc;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.result-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  text-align: left;
+  padding: 12px;
+  border-radius: 16px;
+  border: 1px solid #243041;
+  background: #0f172a;
+  color: #e5e7eb;
+  cursor: pointer;
+}
+
+.result-item:hover {
+  border-color: #334155;
+  background: #111827;
+}
+
+.result-item.selected {
+  border-color: #64748b;
+  box-shadow: 0 0 0 3px rgba(100,116,139,0.12);
+}
+
+.result-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 1px solid #334155;
+}
+
+.result-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.result-login {
+  font-weight: 700;
+  color: #f8fafc;
+  word-break: break-word;
+}
+
+.result-type {
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+@media (max-width: 768px) {
+  .user-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .user-avatar {
+    width: 96px;
+    height: 96px;
+  }
+
+  .search-input-group {
+    flex-direction: column;
+  }
+
+  .repo-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .chart-container {
+    height: 300px;
+  }
+}
